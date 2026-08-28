@@ -1,0 +1,4 @@
+export circuit verify_role(secret_key: Bytes<32>, expected_key: Bytes<32>): Boolean {
+    assert(secret_key == expected_key, "No permission");
+    return true;
+}

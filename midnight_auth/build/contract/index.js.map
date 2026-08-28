@@ -1,0 +1,8 @@
+{
+  "version": 3,
+  "file": "index.js",
+  "sourceRoot": "../../",
+  "sources": ["zk_rbac.compact"],
+  "names": [],
+  "mappings": ";;;;;;;;;;;;;;;EAAA;;;;;;;;;;MAAA,AAAA,WAGC;;OAAA;;;;GAAC;EAHF;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;GAGE;EAHF,AAAA,cAGC,CAH0B,YAAqB,EAAE,cAAuB;0CAC9D,YAAU,EAAI,cAAY;;;GAEpC;;;;;;;;;;;;;;;;;;;;;;;;;;;EAHD,AAAA,WAGC;;;;UAH0B,YAAqB;UAAE,cAAuB;;;;;;;;;;;;;;;yCAA9C,YAAqB,EAAE,cAAuB;GAGxE;;;;"
+}
