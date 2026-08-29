@@ -1,16 +1,14 @@
-
 .env
 *.env
 .env/
-
 
 __pycache__/
 *.pyc
 .pytest_cache/
 
-=
 venv/
 .venv/
 env/
 ENV/
 .agents/
+node_modules/
